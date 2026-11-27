@@ -24,4 +24,4 @@ Python, FastAPI, PostgreSQL with row-level security, Next.js and React, a PWA an
 
 ## Contact
 
-hello@lemko.tech
+support@lemko.tech
