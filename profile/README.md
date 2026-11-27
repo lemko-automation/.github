@@ -8,14 +8,12 @@
   </picture>
 </a>
 
-**CRM Systems · Process Automation · Production Scheduling · Logistics · Software Development**
-
 We build CRM systems and automation for small service businesses, and we optimize processes in production and delivery.
 
-<a href="https://lemko.tech"><img alt="Website: lemko.tech" src="https://img.shields.io/badge/WEBSITE-LEMKO.TECH-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=3f3f46"></a>
-<a href="https://www.linkedin.com/company/lemko-automation"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-FOLLOW_US-0A66C2?style=for-the-badge&labelColor=3f3f46"></a>
-<a href="https://www.instagram.com/lemko.automation"><img alt="Instagram" src="https://img.shields.io/badge/INSTAGRAM-@LEMKO.AUTOMATION-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=3f3f46"></a>
-<a href="mailto:support@lemko.tech"><img alt="E-mail: support@lemko.tech" src="https://img.shields.io/badge/E--MAIL-SUPPORT@LEMKO.TECH-1f5fff?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=3f3f46"></a>
+<a href="https://lemko.tech"><img alt="Website" src="https://img.shields.io/badge/lemko.tech-18181b?style=flat-square&logo=googlechrome&logoColor=white"></a>
+<a href="https://www.linkedin.com/company/lemko-automation"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/lemko.automation"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-18181b?style=flat-square&logo=instagram&logoColor=white"></a>
+<a href="mailto:support@lemko.tech"><img alt="E-mail" src="https://img.shields.io/badge/support%40lemko.tech-18181b?style=flat-square&logo=maildotru&logoColor=white"></a>
 
 </div>
 
@@ -57,24 +55,24 @@ All our CRMs run on one shared core: clients, roles and access, payments, invoic
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Android](https://img.shields.io/badge/Android-34A853?logo=android&logoColor=white)
-![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-18181b?style=flat-square&logo=sqlalchemy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-18181b?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Android](https://img.shields.io/badge/Android-18181b?style=flat-square&logo=android&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/OR--Tools-18181b?style=flat-square&logo=google&logoColor=white)
 
 </div>
 
 ## Where we work
 
-Poland first, then Czechia, Slovakia, Germany and Ukraine. Our programs work in Polish, English, Ukrainian and German.
+Poland first, then Germany, Czechia, Slovakia and Ukraine. Our programs work in Polish, German, English and Ukrainian.
 
 ---
 
