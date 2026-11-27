@@ -2,9 +2,9 @@
 
 <a href="https://lemko.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lemko-automation/.github/a9d887d3dbd5c28f37aa9bf2a430138e8336a914/assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lemko-automation/.github/a9d887d3dbd5c28f37aa9bf2a430138e8336a914/assets/banner-light.svg">
-    <img alt="Lemko Automation" src="https://raw.githubusercontent.com/lemko-automation/.github/a9d887d3dbd5c28f37aa9bf2a430138e8336a914/assets/banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lemko-automation/.github/main/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lemko-automation/.github/main/assets/banner-light.svg">
+    <img alt="Lemko Automation" src="https://raw.githubusercontent.com/lemko-automation/.github/main/assets/banner-dark.svg" width="100%">
   </picture>
 </a>
 
