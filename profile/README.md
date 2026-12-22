@@ -8,7 +8,7 @@
   </picture>
 </a>
 
-We build CRM systems and automation for small service businesses, and we optimize processes in production and delivery.
+We are a technology company from Kraków. We build the systems that whole companies run on.
 
 <a href="https://lemko.tech"><img alt="Website" src="https://img.shields.io/badge/lemko.tech-18181b?style=flat-square&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/company/lemko-automation"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white"></a>
@@ -19,9 +19,13 @@ We build CRM systems and automation for small service businesses, and we optimiz
 
 ---
 
+## Platform
+
+Lemko Core is our own platform: a cloud foundation in the European Union with access rights, security and ready modules for requests, orders, scheduling, documents, billing, stock and client messages.
+
 ## Products
 
-All our CRMs run on one shared core: clients, roles and access, payments, invoices with KSeF, client messages by SMS, e-mail and messengers, and a phone app that keeps working without internet. Each trade gets its own configuration and modules on top of that core.
+Both products are sold by subscription and run on Lemko Core.
 
 <table>
   <tr>
@@ -34,20 +38,19 @@ All our CRMs run on one shared core: clients, roles and access, payments, invoic
     <td width="50%" valign="top">
       <a href="https://construction.lemko.tech"><img src="https://raw.githubusercontent.com/lemko-automation/.github/main/assets/tile-construction.svg" width="56" alt=""></a>
       <h3><a href="https://construction.lemko.tech">Lemko Construction</a></h3>
-      <p>A CRM for small construction crews. It keeps sites, the work plan and site money, gives the foreman a phone app, and prepares documents for the client.</p>
+      <p>In early access. A CRM for small construction crews. It keeps sites, the work plan and site money, gives the foreman a phone app, and prepares documents for the client.</p>
       <p><a href="https://construction.lemko.tech">construction.lemko.tech →</a></p>
     </td>
   </tr>
 </table>
 
-## What we do
+## How we work with companies
 
 <table>
   <tr>
-    <td width="25%" valign="top"><b>Ready CRMs for narrow trades</b><br><br>Programs for service businesses that work out of the box and grow with new modules.</td>
-    <td width="25%" valign="top"><b>Process automation</b><br><br>We take one process, such as requests, client notices or reports, and connect the services a company already uses.</td>
-    <td width="25%" valign="top"><b>Production and delivery</b><br><br>Scheduling, equipment efficiency and routing for manufacturing and logistics companies.</td>
-    <td width="25%" valign="top"><b>Software to order</b><br><br>A CRM or an integration built around how a particular company works, on the same proven core.</td>
+    <td width="33%" valign="top"><b>One process first</b><br><br>We take one process, such as requests, orders, documents or billing, and remove the manual work in it.</td>
+    <td width="33%" valign="top"><b>A system for the whole company</b><br><br>We build a full system on Lemko Core, around the way your company works.</td>
+    <td width="33%" valign="top"><b>Connected to your stack</b><br><br>The system connects to the programs you already use.</td>
   </tr>
 </table>
 
